@@ -11,6 +11,7 @@ Versión intermedia de EcoAves, una aplicación móvil sobre las aves de la Lagu
 | Año | 2024 |
 | Repositorios del trabajo | [C38-EcoAves](https://github.com/cardel-trabajos-de-grado/C38-EcoAves): primera versión, de enero de 2024<br>[C38-EcoAvesApp](https://github.com/cardel-trabajos-de-grado/C38-EcoAvesApp): versión intermedia, de febrero a abril de 2024 (este repositorio)<br>[C38-ecoavesapp-master](https://github.com/cardel-trabajos-de-grado/C38-ecoavesapp-master): versión final, de abril a junio de 2024 |
 | Repositorio original | https://github.com/sranderca/EcoAvesApp |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C38-ecoaves-web/ |
 
 ## De qué trata
 
